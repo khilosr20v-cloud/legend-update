@@ -1,8 +1,8 @@
 {
-  "version": 35,
-  "label": "3.5",
-  "link": "https://drive.google.com/file/d/1ZcylBoHaXBmCGfp9UvPa6cmcjGMrySCF/view?usp=sharing",
-  "notes": "Multiplayer is out",
+  "version": 36,
+  "label": "3.6",
+  "link": "https://drive.google.com/file/d/1pnIEb8jiWr91cacct2E1fkMBzq9AcTiq/view?usp=sharing",
+  "notes": "Update (3.6)\n\n•redid the w205 c63 noise\n•made the 318is 28% spawn chance\n•gave the m340i,c63s,c63,m3 and kaiju \n5 extra upgrade stages and gave the r34 8 extra upgrade stages \n•added 2 new cars (newspec Sti200 + 200ts kadett hatchback) \n•added a filter and time limit to the online marketplace \n•added the ability to tow cars with a trailer to track (must own a bakkie to do this,press the trailer button to garage screen)\n•added one new paid car/bakkie (Ford Raptor V6)\n•added cloudsave \n•tried fixing that ugly paint/rim issue again \n•redid basically the entire UI and how the race select screen wo",
   "force": true,
-  "published": 1796756783
+  "published": 1796846843
 }
