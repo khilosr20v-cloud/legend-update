@@ -1,8 +1,8 @@
 {
-  "version": 37,
-  "label": "3.7",
-  "link": "https://drive.google.com/file/d/1BLKwvEQIRDskrt4r_79O9VoX4hsr7KJP/view?usp=sharing",
-  "notes": "Update (3.7) \n\n•added c20xe engine swap for korsa\n•trailer wheels now move when driving \n•increased garage space/payouts and added more upgrades \n•added more upgrade stages for the kaiju\n•Removed the garage bays (brought missing wheel issues to the game)\n•added ability to have to drag slicks in either front or rear instead of forced for all wheels (still affects grip depending on whether you have all 4 on or not)\n•redid f90 sound\n•redid tyre squel noise\n•added 1 new achievement car (hit level 250 and unlock the F80 M3 Competition)\n•added generic engine preview images to the shop\n•moved drag sh",
+  "version": 38,
+  "label": "3.8",
+  "link": "https://drive.google.com/file/d/1Xdk2qhMW-9uDwPfKN7Z5fx7c8ceK7GMA/view?usp=sharing",
+  "notes": "Update (3.8)",
   "force": true,
-  "published": 1797107544
+  "published": 1797321892
 }
